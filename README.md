@@ -67,9 +67,9 @@ Sistema de recomendación de animes basado en valoraciones de los usuarios, desa
  ┃ ┣ 📂 models
  ┃ ┃ ┣ 📜 recommendation_model.py
  ┣ 📂 data
- ┃ ┃ ┣ 📜 anime.csv
- ┃ ┃ ┣ 📜 rating.csv
- ┃ ┃ ┣ 📜 users.json
+ ┃ ┣ 📜 anime.csv
+ ┃ ┣ 📜 rating.csv
+ ┃ ┣ 📜 users.json
  ┣ 📂 front
  ┃ ┣ 📜 logginweb.html
  ┃ ┣ 📜 app.html
