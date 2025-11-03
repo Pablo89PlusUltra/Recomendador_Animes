@@ -1,21 +1,39 @@
-# Recomendador de Animes
+# Recomendador de Animes, RecoAnimesFLV
 
-Sistema de recomendación de animes basado en valoraciones de usuario, desarrollado con **Flask (BackEnd)** y una interfaz web HTML + CSS con temática anime futurista.
+Sistema de recomendación de animes basado en valoraciones de los usuarios, desarrollado con **Flask (BackEnd)** y una interfaz web **HTML + CSS (FrontEnd)** con temática de anime y inspiración de Solo Leveling.
 
 ---
 
 ## Iniciar la App
 
-1. Abre una terminal dentro de la carpeta del proyecto (por ejemplo, `/back`).
-2. Instala las dependencias necesarias:
+1. Abre una terminal dentro de la carpeta `/back` del proyecto o cambia el directorio a dicha carpeta.
+   ```bash
+   /cd ../Recomendador_Animes/back
+   ```
+2. Instala **Python** y **pip** desde navegador o desde la terminal:
+
+   **Windows**: [Descargar desde python.org](https://www.python.org/downloads/)  
+     (marca la opción *“Add Python to PATH”* durante la instalación)
+
+   **macOS**
+     ```bash
+     brew install python3
+     ```
+
+   **Linux (Ubuntu/Debian)**
+     ```bash
+     sudo apt update
+     sudo apt install python3 python3-pip -y
+     ```
+3. Instala las dependencias necesarias:
    ```bash
    pip install -r requirements.txt
    ```
-3. Ejecuta el servidor:
+4. Ejecuta el servidor:
    ```bash
    python app.py
    ```
-4. Por defecto, el servidor se ejecutará en:
+5. Por defecto, el servidor se ejecutará en:
    ```
    http://127.0.0.1:5000
    ```
